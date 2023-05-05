@@ -25,9 +25,9 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "node init && react-scripts start",
     "watch-tailwind": "npx tailwindcss -i ./src/index.css -o ./dist/output.css --watch",
-    "build": "npx tailwindcss -i ./src/index.css -o ./dist/output.css && react-scripts build",
+    "build": "node init && npx tailwindcss -i ./src/index.css -o ./dist/output.css && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
